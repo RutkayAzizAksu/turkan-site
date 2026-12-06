@@ -27,8 +27,10 @@
       b.setAttribute("aria-pressed", b.getAttribute("data-set-lang") === lang ? "true" : "false");
     }
     setMeta(isEn ? "en" : "tr");
+    for (var j = 0; j < langListeners.length; j++) langListeners[j]();
   }
 
+  var langListeners = [];
   var current = root.classList.contains("en") ? "en" : "tr";
   apply(current);
 
@@ -68,8 +70,12 @@
 
   var status = box.querySelector(".copy-status");
 
+  var lastKey = "";
+  langListeners.push(function () { if (lastKey) say(lastKey); });
+
   function say(key) {
     if (!status) return;
+    lastKey = key;
     var en = root.classList.contains("en");
     var msgs = {
       ok: en ? "Copied: " + code : "Kopyalandı: " + code,

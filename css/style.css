@@ -53,7 +53,7 @@ body::before {
   inset: -40px 0 0 0;
   pointer-events: none;
   z-index: 0;
-  opacity: .12;
+  opacity: .08;
   background-image: repeating-linear-gradient(
     100deg,
     transparent 0 22px,
@@ -574,4 +574,19 @@ code {
   padding: .05em .35em;
   background: var(--night);
   color: var(--gold);
+}
+
+/* Data tables stack into cards on small screens. */
+@media (max-width: 640px) {
+  .doc table.stack, .doc table.stack tbody, .doc table.stack tr, .doc table.stack td { display: block; width: 100%; }
+  .doc table.stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .doc table.stack tr { margin-bottom: 1rem; border: 2px solid var(--line); }
+  .doc table.stack td { border: 0; border-top: 1px dashed var(--line); }
+  .doc table.stack td:first-child { border-top: 0; background: var(--panel-2); }
+  .doc table.stack td:nth-child(2)::before,
+  .doc table.stack td:nth-child(3)::before { display: block; font: 700 .85rem var(--mono); color: var(--gold); }
+  .doc table.stack td:nth-child(2)::before { content: "Neden?"; }
+  .doc table.stack td:nth-child(3)::before { content: "Kim görür?"; }
+  .doc table.stack:lang(en) td:nth-child(2)::before { content: "Why?"; }
+  .doc table.stack:lang(en) td:nth-child(3)::before { content: "Who can see it?"; }
 }
