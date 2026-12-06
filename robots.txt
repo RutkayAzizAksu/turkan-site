@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rutkayazizaksu.github.io/turkan-site/sitemap.xml
