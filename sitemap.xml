@@ -2,19 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://rutkayazizaksu.github.io/turkan-site/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://rutkayazizaksu.github.io/turkan-site/support.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://rutkayazizaksu.github.io/turkan-site/privacy.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://rutkayazizaksu.github.io/turkan-site/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rutkayazizaksu.github.io/turkan-site/privacy-en.html"/>
     <changefreq>yearly</changefreq>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://rutkayazizaksu.github.io/turkan-site/privacy-en.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://rutkayazizaksu.github.io/turkan-site/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rutkayazizaksu.github.io/turkan-site/privacy-en.html"/>
     <changefreq>yearly</changefreq>
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://rutkayazizaksu.github.io/turkan-site/terms.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://rutkayazizaksu.github.io/turkan-site/terms.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rutkayazizaksu.github.io/turkan-site/terms-en.html"/>
     <changefreq>yearly</changefreq>
@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://rutkayazizaksu.github.io/turkan-site/terms-en.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://rutkayazizaksu.github.io/turkan-site/terms.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rutkayazizaksu.github.io/turkan-site/terms-en.html"/>
     <changefreq>yearly</changefreq>

@@ -42,7 +42,7 @@
   <div class="wrap">
     <article class="doc-inner">
       <h1>Privacy Policy</h1>
-      <p class="meta">Effective date: 7 December 2026</p>
+      <p class="meta">Effective date: 9 December 2026</p>
       <p>This policy explains how your personal data is processed when you use the iPhone game <strong>Türkan</strong> (the “Game”). It serves as the information notice under Article 10 of Turkish Law No. 6698 on the Protection of Personal Data (“KVKK”) and as the privacy notice under the EU General Data Protection Regulation (“GDPR”). <a href="privacy.html" hreflang="tr" lang="tr">Türkçe sürüm</a> (the Turkish version prevails in case of any inconsistency).</p>
 
       <div class="summary">
@@ -51,6 +51,7 @@
           <li>Türkan is free: no ads, no in-app purchases, no tracking, and no third-party analytics or advertising SDKs.</li>
           <li>If you play as a guest, your game data stays on your device and is never sent to us.</li>
           <li>If you create an account, we only process what is needed to run your account and the online features.</li>
+          <li>Text chat messages and push-to-talk voice clips are only relayed live, never stored. The microphone is used only while you hold the push-to-talk button.</li>
           <li>We never sell your data or share it for marketing.</li>
           <li>You can delete your account at any time inside the Game (Settings → Delete account); deletion is immediate.</li>
         </ul>
@@ -108,22 +109,28 @@
             <tr><td><strong>Invite code and referral link</strong> — your 6-character code, who invited you, and how many invite rewards you have received.</td><td>Granting invite rewards, preventing abuse.</td><td>Your code is visible to whoever you share it with.</td></tr>
             <tr><td><strong>Game save</strong> — character look, story progress, in-game cash, properties, statistics.</td><td>Keeping your progress, including when you switch devices.</td><td>Only us.</td></tr>
             <tr><td><strong>Leaderboard values</strong> — influence, net worth, districts held, best influence, death count.</td><td>The leaderboard, “Legends” and “Ruler of the city”.</td><td>Other players can see your nickname, influence, districts and net worth on the leaderboard, and your best influence on the Legends list. Your death count is not shown.</td></tr>
-            <tr><td><strong>Reports and blocks</strong> — reporter, reported player and reason (inappropriate name, cheating, harassment, other); blocker and blocked player.</td><td>Keeping the community safe, moderation.</td><td>Only us. We never tell a reported or blocked player who reported or blocked them.</td></tr>
+            <tr><td><strong>Reports and blocks</strong> — reporter, reported player and reason (inappropriate name, cheating, harassment, chat, other); for chat reports, the reported player's recent messages that the reporter saw (up to 600 characters); a flag showing that an account's chat has been muted after chat reports from 3 different players; blocker and blocked player.</td><td>Keeping the community safe, moderation.</td><td>Only us. We never tell a reported or blocked player who reported or blocked them.</td></tr>
             <tr><td><strong>Support messages</strong> — your message and optional contact details; linked to your account.</td><td>Replying to you, fixing problems.</td><td>Only us.</td></tr>
           </tbody>
         </table>
       </div>
 
       <h2 id="live">4. Online play (live data)</h2>
-      <p>While you are in a city room, your character's in-game state (position, heading, vehicle, health and animation), appearance, nickname and the quick messages you send are <strong>relayed live</strong> to the other players in the same room. This data is <strong>not stored</strong>; it is only kept in memory while you are in the room.</p>
-      <p>“Position” here means where your character is in the fictional city. Türkan <strong>never accesses your real-world location (GPS)</strong>. There is no free-text chat; only 8 preset quick messages can be sent.</p>
+      <p>While you are in a city room, your character's in-game state (position, heading, your vehicle or the player's car you ride in as a passenger, health, animation, whether you wear body armor, your wanted stars and the police chasing you), your crew, appearance, nickname, the quick messages you send and your text chat messages are <strong>relayed live</strong> to the other players in the same room. If you lead a crew, your current mission objective and the positions of your mission enemies are also shared with your crew mates.</p>
+      <p><strong>Text chat:</strong> messages are up to 100 characters. Our server masks profanity before relaying a message and limits how often messages can be sent. Messages from players you have blocked are never shown to you.</p>
+      <p><strong>Push-to-talk voice:</strong> while you hold the microphone button, a short clip (up to 6 seconds) is recorded and relayed through our room server only to players near your character in the game world, your crew mates and players in the same car (details in <a href="#permissions">section 6</a>).</p>
+      <p>None of this data is <strong>stored</strong>; it is only kept in memory while you are in the room or relayed in real time. Text chat messages and voice clips are not saved on our servers. The only exception: when a player is reported for chat, the reported player's recent messages that the reporter saw (up to 600 characters) are stored with the report for moderation (see <a href="#account">section 3</a> and <a href="#community">section 12</a>). Voice clips are never stored under any circumstances.</p>
+      <p>You can turn off text chat at any time under Settings → “Text chat”, and push-to-talk under Settings → “Voice chat (push to talk)”.</p>
+      <p>“Position” here means where your character is in the fictional city. Türkan <strong>never accesses your real-world location (GPS)</strong>.</p>
 
       <h2 id="technical">5. Technical data and security</h2>
       <p>When you connect to our servers, your IP address is processed to prevent abuse and excessive requests (rate limiting). <strong>We do not store raw IP addresses</strong> in our database: we only keep short-lived counters derived from a one-way hash of the IP address (or, for sign-in attempts, of the email address), and these are deleted within about 24 hours.</p>
       <p>Our hosting provider, Cloudflare, processes connection data (such as IP addresses) on its infrastructure to deliver the service and protect it against attacks.</p>
 
       <h2 id="permissions">6. App permissions</h2>
-      <p>Türkan does not ask for access to your location, contacts, camera or microphone, and it does not read your photos. Only if you choose to save a share card to Photos does it ask for permission to <strong>add</strong> images to your photo library. Sharing happens through the iOS share sheet and only when you choose to.</p>
+      <p>Türkan does not ask for access to your location, contacts or camera, and it does not read your photos.</p>
+      <p><strong>Microphone:</strong> used only for push-to-talk voice; the permission is requested the first time you hold the microphone button. While you hold the button, a short clip (up to 6 seconds, AAC) is recorded on your device and relayed in real time through our room server only to players near your character, your crew mates and players in the same car. Voice clips are <strong>never stored</strong>: they are not kept on our servers, and the temporary file on your device is deleted right after sending. No speech recognition (speech-to-text) is used. You can turn off microphone access in iOS Settings, or push-to-talk in the Game under Settings → “Voice chat (push to talk)”, at any time.</p>
+      <p><strong>Photos:</strong> only if you choose to save a share card to Photos does it ask for permission to <strong>add</strong> images to your photo library. Sharing happens through the iOS share sheet and only when you choose to.</p>
 
       <h2 id="dont">7. What we don't do</h2>
       <ul>
@@ -136,8 +143,8 @@
 
       <h2 id="legal">8. Purposes and legal bases</h2>
       <ul>
-        <li><strong>Creating your account and providing the Game</strong> (sign-in, saves, online city, leaderboard, invite rewards): KVKK Art. 5(2)(c) — performance of a contract; GDPR Art. 6(1)(b).</li>
-        <li><strong>Security and abuse prevention</strong> (rate limiting, cheating and harassment reports, blocking, moderation): KVKK Art. 5(2)(f) — legitimate interests; GDPR Art. 6(1)(f).</li>
+        <li><strong>Creating your account and providing the Game</strong> (sign-in, saves, online city, text chat and push-to-talk, leaderboard, invite rewards): KVKK Art. 5(2)(c) — performance of a contract; GDPR Art. 6(1)(b).</li>
+        <li><strong>Security and abuse prevention</strong> (rate limiting, profanity filter, cheating, harassment and chat reports, automatic chat muting, blocking, moderation): KVKK Art. 5(2)(f) — legitimate interests; GDPR Art. 6(1)(f).</li>
         <li><strong>Answering support requests:</strong> KVKK Art. 5(2)(c) and (f); GDPR Art. 6(1)(b) and (f).</li>
         <li><strong>Legal obligations and the establishment or defence of legal claims:</strong> KVKK Art. 5(2)(ç) and (e); GDPR Art. 6(1)(c) and (f).</li>
       </ul>
@@ -154,9 +161,10 @@
       <h2 id="retention">10. Retention and deletion</h2>
       <ul>
         <li><strong>Account data:</strong> kept until you delete your account. Data of inactive accounts may be kept for as long as the account exists.</li>
-        <li><strong>Deleting your account:</strong> in the Game, Settings → Delete account. Deletion is <strong>immediate and permanent</strong>: your account, sessions, save, leaderboard entry, blocks, reports made by you or about you, and support messages linked to your account are deleted. Deleted data may remain in the infrastructure provider's automatic short-term recovery backups for up to 30 days before being permanently overwritten.</li>
+        <li><strong>Deleting your account:</strong> in the Game, Settings → Delete account. Deletion is <strong>immediate and permanent</strong>: your account, sessions, save, leaderboard entry, blocks, reports made by you or about you (including messages attached to chat reports), and support messages linked to your account are deleted. Deleted data may remain in the infrastructure provider's automatic short-term recovery backups for up to 30 days before being permanently overwritten.</li>
         <li><strong>Dying in the Game:</strong> your save and influence are reset; your best influence and death count remain on your account.</li>
-        <li><strong>Live online data:</strong> not stored.</li>
+        <li><strong>Live online data</strong> (including text chat messages and push-to-talk voice clips): not stored.</li>
+        <li><strong>Reports and the recent messages attached to chat reports:</strong> kept as long as the report is kept; deleted together with the report when the reporter or the reported player deletes their account.</li>
         <li><strong>Rate-limit counters:</strong> about 24 hours at most.</li>
         <li><strong>Session tokens:</strong> up to 180 days, or until you sign out.</li>
         <li><strong>Support messages sent without an account:</strong> only as long as needed to answer and follow up on the request.</li>
@@ -166,7 +174,7 @@
       <p>All connections are encrypted with HTTPS/TLS. Passwords are protected with PBKDF2 on the device and a salted hash on the server; session tokens are stored only as hashes; rate limiting is enforced; and we collect only the minimum data needed. No system is perfect; if a data breach occurs, we will notify as required by law.</p>
 
       <h2 id="community">12. Community safety and automated decisions</h2>
-      <p>Players can't hurt each other and can only communicate with preset messages. If a nickname is reported as an “inappropriate name” by <strong>3 different players</strong>, it is automatically replaced with a random name and you are asked to choose a new one. If you want to challenge this automated result, write to us through Settings → Support and a human will review it.</p>
+      <p>Players can't hurt each other. In text chat, our server automatically masks profanity and limits how often messages can be sent. If a nickname is reported as an “inappropriate name” by <strong>3 different players</strong>, it is automatically replaced with a random name and you are asked to choose a new one. If a player is reported for chat by <strong>3 different players</strong>, their chat is muted automatically. If you want to challenge one of these automated results, write to us through Settings → Support and a human will review it.</p>
 
       <h2 id="children">13. Children</h2>
       <p>Türkan is not directed at children under 13, and we do not knowingly collect personal data from anyone under 13. If you are below the age of digital consent in your country, play with a parent's permission or as a guest. If you believe a child under 13 has created an account, contact us and we will delete it.</p>
